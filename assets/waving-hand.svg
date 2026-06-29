@@ -1,0 +1,22 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Waving hand</title>
+  <desc id="desc">A simple yellow hand waving continuously.</desc>
+  <g transform-origin="34px 52px">
+    <animateTransform
+      attributeName="transform"
+      type="rotate"
+      values="-18 34 52; 10 34 52; -24 34 52; 8 34 52; -18 34 52; -18 34 52"
+      keyTimes="0;0.18;0.38;0.58;0.78;1"
+      dur="1.35s"
+      repeatCount="indefinite"/>
+    <g transform="rotate(-18 34 52)">
+      <path d="M20.5 55.5C14.7 53.8 10.4 49.4 8.9 43.8L7.2 37.5C6.3 34.2 8.6 31.2 11.8 31.2C13.5 31.2 15.1 32.1 16 33.5L19.2 38.6V16.4C19.2 13.9 21.2 11.9 23.7 11.9C26.2 11.9 28.2 13.9 28.2 16.4V30.3V12.2C28.2 9.7 30.2 7.7 32.7 7.7C35.2 7.7 37.2 9.7 37.2 12.2V30.3V15.2C37.2 12.7 39.2 10.7 41.7 10.7C44.2 10.7 46.2 12.7 46.2 15.2V32.3V22.2C46.2 19.9 48.1 18 50.4 18C52.7 18 54.6 19.9 54.6 22.2V39.2C54.6 48.7 47.3 56.3 37.8 56.3H27.2C24.9 56.3 22.7 56 20.5 55.5Z" fill="#FFD66B"/>
+      <path d="M20.5 55.5C14.7 53.8 10.4 49.4 8.9 43.8L7.2 37.5C6.3 34.2 8.6 31.2 11.8 31.2C13.5 31.2 15.1 32.1 16 33.5L19.2 38.6V16.4C19.2 13.9 21.2 11.9 23.7 11.9C26.2 11.9 28.2 13.9 28.2 16.4V30.3V12.2C28.2 9.7 30.2 7.7 32.7 7.7C35.2 7.7 37.2 9.7 37.2 12.2V30.3V15.2C37.2 12.7 39.2 10.7 41.7 10.7C44.2 10.7 46.2 12.7 46.2 15.2V32.3V22.2C46.2 19.9 48.1 18 50.4 18C52.7 18 54.6 19.9 54.6 22.2V39.2C54.6 48.7 47.3 56.3 37.8 56.3H27.2C24.9 56.3 22.7 56 20.5 55.5Z" stroke="#C98916" stroke-width="2.6" stroke-linejoin="round"/>
+      <path d="M19.3 38.8L24.2 45.2" stroke="#C98916" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M28.2 30.3V40.6" stroke="#C98916" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M37.2 30.3V40.5" stroke="#C98916" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M46.2 32.3V40.4" stroke="#C98916" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M24 50.3C29.7 52.4 40.8 52 46.4 46.7" stroke="#E6A817" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

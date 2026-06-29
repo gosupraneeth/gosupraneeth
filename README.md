@@ -4,7 +4,10 @@
   <img src="./assets/intro-typing.svg" alt="Praneeth Gosu animated intro" width="100%" />
 </div>
 
-<h1 align="center">Hi, I'm Praneeth Gosu 👋</h1>
+<h1 align="center">
+  Hi, I'm Praneeth Gosu
+  <img src="./assets/wave.gif" width="42" height="42" alt="waving hand" />
+</h1>
 
 <p align="center">
   <b>Software Engineer at Cisco</b> building full-stack products, AI-assisted workflows, developer tooling, and research-backed systems.
