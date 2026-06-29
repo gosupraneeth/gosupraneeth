@@ -1,0 +1,100 @@
+<svg width="1600" height="500" viewBox="0 0 1600 500" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Praneeth Gosu light profile banner</title>
+  <desc id="desc">A soft light-colored profile banner with the name Praneeth Gosu and software engineering themes.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1600" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FDFF"/>
+      <stop offset="0.42" stop-color="#FFFDF8"/>
+      <stop offset="1" stop-color="#FFF7F5"/>
+    </linearGradient>
+    <linearGradient id="line" x1="230" y1="250" x2="1370" y2="250" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="0.18" stop-color="#38BDF8"/>
+      <stop offset="0.48" stop-color="#34D399"/>
+      <stop offset="0.76" stop-color="#FBBF24"/>
+      <stop offset="1" stop-color="#FB7185" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="mintBlob" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 90) rotate(44) scale(390 240)">
+      <stop stop-color="#A7F3D0" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#A7F3D0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="skyBlob" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(110 380) rotate(-20) scale(360 220)">
+      <stop stop-color="#BAE6FD" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#BAE6FD" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="peachBlob" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1390 105) rotate(-30) scale(430 250)">
+      <stop stop-color="#FED7AA" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#FED7AA" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lavBlob" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1265 410) rotate(14) scale(360 230)">
+      <stop stop-color="#DDD6FE" stop-opacity="0.76"/>
+      <stop offset="1" stop-color="#DDD6FE" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softShadow" x="-20%" y="-40%" width="140%" height="180%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#64748B" flood-opacity="0.16"/>
+    </filter>
+    <filter id="tinyGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="2" fill="#94A3B8" opacity="0.22"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="500" rx="42" fill="url(#paper)"/>
+  <rect width="1600" height="500" rx="42" fill="url(#mintBlob)"/>
+  <rect width="1600" height="500" rx="42" fill="url(#skyBlob)"/>
+  <rect width="1600" height="500" rx="42" fill="url(#peachBlob)"/>
+  <rect width="1600" height="500" rx="42" fill="url(#lavBlob)"/>
+
+  <path d="M-40 132C122 36 221 78 358 112C502 147 625 155 754 88C914 4 1008 16 1157 71C1301 123 1422 92 1640 12" stroke="#FFFFFF" stroke-width="18" stroke-opacity="0.72"/>
+  <path d="M-30 150C124 54 221 96 360 130C506 166 625 174 754 108C912 27 1014 34 1158 90C1306 147 1434 111 1640 32" stroke="#F8FAFC" stroke-width="4" stroke-opacity="0.96"/>
+  <path d="M-50 404C176 353 292 414 438 438C613 467 720 420 823 345C958 248 1098 267 1244 334C1387 400 1501 383 1650 322" stroke="#FFFFFF" stroke-width="16" stroke-opacity="0.75"/>
+  <path d="M-44 421C179 374 291 431 438 454C611 481 724 438 826 365C960 269 1096 285 1241 352C1386 419 1505 403 1650 344" stroke="#E2E8F0" stroke-width="3" stroke-opacity="0.65"/>
+
+  <g opacity="0.38">
+    <rect x="52" y="75" width="220" height="145" fill="url(#dots)"/>
+    <rect x="1324" y="72" width="226" height="146" fill="url(#dots)"/>
+    <rect x="88" y="325" width="190" height="120" fill="url(#dots)"/>
+    <rect x="1295" y="340" width="200" height="92" fill="url(#dots)"/>
+  </g>
+
+  <g stroke-linecap="round" stroke-linejoin="round" opacity="0.64">
+    <path d="M95 286H222C240 286 249 276 249 258V205" stroke="#FBBF24" stroke-width="3"/>
+    <path d="M1370 171H1261C1245 171 1236 180 1236 196V246" stroke="#FDBA74" stroke-width="3"/>
+    <path d="M136 355H269C287 355 296 364 296 382V425" stroke="#7DD3FC" stroke-width="3"/>
+    <path d="M1306 319H1425C1443 319 1452 310 1452 292V253" stroke="#C4B5FD" stroke-width="3"/>
+  </g>
+
+  <g filter="url(#tinyGlow)">
+    <circle cx="95" cy="286" r="8" fill="#38BDF8"/>
+    <circle cx="249" cy="205" r="8" fill="#FBBF24"/>
+    <circle cx="1236" cy="246" r="8" fill="#F59E0B"/>
+    <circle cx="1370" cy="171" r="8" fill="#FB7185"/>
+    <circle cx="296" cy="425" r="7" fill="#34D399"/>
+    <circle cx="1452" cy="253" r="7" fill="#A78BFA"/>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <rect x="295" y="118" width="1010" height="264" rx="46" fill="#FFFFFF" fill-opacity="0.68"/>
+    <rect x="296" y="119" width="1008" height="262" rx="45" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.9"/>
+    <path d="M455 332H1145" stroke="#9BCBC6" stroke-width="4" stroke-linecap="round"/>
+    <text x="800" y="247" text-anchor="middle" font-family="Brush Script MT, Segoe Script, Apple Chancery, Snell Roundhand, Comic Sans MS, cursive" font-size="104" font-weight="500" letter-spacing="0" fill="#155E63" textLength="690" lengthAdjust="spacingAndGlyphs">
+      Praneeth Gosu
+    </text>
+    <text x="800" y="305" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="650" letter-spacing="0" fill="#475569">
+      Software Engineer • AI Workflows • Full-Stack Systems
+    </text>
+  </g>
+
+  <g opacity="0.72">
+    <text x="104" y="132" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" fill="#0EA5E9">&lt;/&gt;</text>
+    <text x="1410" y="383" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" fill="#10B981">{ }</text>
+    <text x="1348" y="132" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" fill="#F59E0B">fn</text>
+    <text x="188" y="398" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" fill="#A855F7">ai</text>
+  </g>
+</svg>

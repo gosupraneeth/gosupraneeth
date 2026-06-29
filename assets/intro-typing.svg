@@ -1,0 +1,57 @@
+<svg width="1000" height="120" viewBox="0 0 1000 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Animated profile intro</title>
+  <desc id="desc">Animated headline for Praneeth Gosu's GitHub profile.</desc>
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1000" y2="120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE"/>
+      <stop offset="0.35" stop-color="#34D399"/>
+      <stop offset="0.7" stop-color="#F59E0B"/>
+      <stop offset="1" stop-color="#FB7185"/>
+    </linearGradient>
+    <filter id="softGlow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1000" height="120" rx="24" fill="#0B1220"/>
+  <rect x="1" y="1" width="998" height="118" rx="23" stroke="url(#accent)" stroke-width="2" opacity="0.9"/>
+  <g opacity="0.32">
+    <circle cx="70" cy="28" r="5" fill="#22D3EE">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="915" cy="92" r="7" fill="#34D399">
+      <animate attributeName="opacity" values="1;0.25;1" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="840" cy="25" r="4" fill="#F59E0B">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="1.9s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <text x="50" y="47" fill="#E5E7EB" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="25" font-weight="700">
+    Praneeth Gosu
+  </text>
+  <text x="50" y="84" fill="url(#accent)" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="28" font-weight="800" filter="url(#softGlow)">
+    <tspan opacity="1">Full-stack engineer</tspan>
+    <tspan opacity="0">AI workflow builder</tspan>
+    <tspan opacity="0">Research-backed problem solver</tspan>
+    <animate attributeName="opacity" values="1;1;0;0;0;0;1" keyTimes="0;0.28;0.34;0.62;0.68;0.95;1" dur="9s" repeatCount="indefinite"/>
+  </text>
+  <text x="50" y="84" fill="url(#accent)" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="28" font-weight="800" filter="url(#softGlow)">
+    <tspan>AI workflow builder</tspan>
+    <animate attributeName="opacity" values="0;0;1;1;0;0;0" keyTimes="0;0.28;0.34;0.62;0.68;0.95;1" dur="9s" repeatCount="indefinite"/>
+  </text>
+  <text x="50" y="84" fill="url(#accent)" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="28" font-weight="800" filter="url(#softGlow)">
+    <tspan>Research-backed problem solver</tspan>
+    <animate attributeName="opacity" values="0;0;0;0;1;1;0" keyTimes="0;0.28;0.34;0.62;0.68;0.95;1" dur="9s" repeatCount="indefinite"/>
+  </text>
+  <g transform="translate(790 40)">
+    <rect x="0" y="0" width="150" height="42" rx="21" fill="#111827" stroke="#334155"/>
+    <circle cx="30" cy="21" r="8" fill="#34D399">
+      <animate attributeName="r" values="8;12;8" dur="1.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0.45;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="50" y="27" fill="#CBD5E1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">shipping</text>
+  </g>
+</svg>

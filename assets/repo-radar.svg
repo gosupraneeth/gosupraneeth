@@ -1,0 +1,60 @@
+<svg width="1000" height="260" viewBox="0 0 1000 260" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Repository radar animation</title>
+  <desc id="desc">Animated map of repository themes: AI agents, full stack, research, and algorithms.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1000" y2="260" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#08111F"/>
+      <stop offset="0.48" stop-color="#102033"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="line" x1="170" y1="130" x2="830" y2="130" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE"/>
+      <stop offset="0.5" stop-color="#34D399"/>
+      <stop offset="1" stop-color="#F97316"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1000" height="260" rx="28" fill="url(#bg)"/>
+  <path d="M180 131C285 50 379 214 499 131C619 48 710 210 820 131" stroke="url(#line)" stroke-width="3" opacity="0.75"/>
+  <path d="M180 131C285 50 379 214 499 131C619 48 710 210 820 131" stroke="url(#line)" stroke-width="8" opacity="0.15"/>
+  <g filter="url(#glow)">
+    <circle cx="180" cy="131" r="20" fill="#22D3EE"/>
+    <circle cx="390" cy="190" r="20" fill="#34D399"/>
+    <circle cx="610" cy="72" r="20" fill="#F59E0B"/>
+    <circle cx="820" cy="131" r="20" fill="#FB7185"/>
+  </g>
+  <g>
+    <circle cx="180" cy="131" r="31" stroke="#22D3EE" stroke-width="3" opacity="0.65">
+      <animate attributeName="r" values="28;46;28" dur="2.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.75;0.05;0.75" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="390" cy="190" r="31" stroke="#34D399" stroke-width="3" opacity="0.65">
+      <animate attributeName="r" values="28;46;28" dur="2.5s" begin="0.45s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.75;0.05;0.75" dur="2.5s" begin="0.45s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="610" cy="72" r="31" stroke="#F59E0B" stroke-width="3" opacity="0.65">
+      <animate attributeName="r" values="28;46;28" dur="2.5s" begin="0.9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.75;0.05;0.75" dur="2.5s" begin="0.9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="820" cy="131" r="31" stroke="#FB7185" stroke-width="3" opacity="0.65">
+      <animate attributeName="r" values="28;46;28" dur="2.5s" begin="1.35s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.75;0.05;0.75" dur="2.5s" begin="1.35s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <g font-family="Inter, Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <text x="180" y="84" fill="#E0F2FE" font-size="19" font-weight="800">AI Agents</text>
+    <text x="180" y="224" fill="#CBD5E1" font-size="14">ADK, Vertex AI, GenAI workflows</text>
+    <text x="390" y="145" fill="#DCFCE7" font-size="19" font-weight="800">Full Stack</text>
+    <text x="390" y="230" fill="#CBD5E1" font-size="14">React, Angular, Django, APIs</text>
+    <text x="610" y="39" fill="#FEF3C7" font-size="19" font-weight="800">Research</text>
+    <text x="610" y="116" fill="#CBD5E1" font-size="14">IEEE, IoT, PUF, NLP, HCI</text>
+    <text x="820" y="84" fill="#FFE4E6" font-size="19" font-weight="800">Algorithms</text>
+    <text x="820" y="224" fill="#CBD5E1" font-size="14">Graph search, Minimax, PageRank</text>
+  </g>
+</svg>
