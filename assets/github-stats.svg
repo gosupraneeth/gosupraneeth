@@ -1,0 +1,52 @@
+<svg width="460" height="210" viewBox="0 0 460 210" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Praneeth Gosu GitHub stats</title>
+  <desc id="desc">Static GitHub profile statistics for gosupraneeth based on public repository metadata.</desc>
+  <defs>
+    <linearGradient id="border" x1="0" y1="0" x2="460" y2="210" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="0.5" stop-color="#34D399"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect x="1" y="1" width="458" height="208" rx="18" fill="#171A29"/>
+  <rect x="1" y="1" width="458" height="208" rx="18" stroke="url(#border)" stroke-width="2" opacity="0.9"/>
+  <circle cx="402" cy="44" r="44" fill="#38BDF8" opacity="0.08"/>
+  <circle cx="60" cy="182" r="60" fill="#34D399" opacity="0.08"/>
+
+  <text x="28" y="43" fill="#E5E7EB" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="800">GitHub Stats</text>
+  <text x="28" y="68" fill="#94A3B8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">@gosupraneeth • public profile snapshot</text>
+
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <g transform="translate(28 96)">
+      <rect width="124" height="74" rx="14" fill="#0F172A" opacity="0.78"/>
+      <text x="62" y="31" text-anchor="middle" fill="#60A5FA" font-size="28" font-weight="850">23</text>
+      <text x="62" y="55" text-anchor="middle" fill="#CBD5E1" font-size="13" font-weight="700">Public Repos</text>
+    </g>
+    <g transform="translate(168 96)">
+      <rect width="124" height="74" rx="14" fill="#0F172A" opacity="0.78"/>
+      <text x="62" y="31" text-anchor="middle" fill="#FBBF24" font-size="28" font-weight="850">2</text>
+      <text x="62" y="55" text-anchor="middle" fill="#CBD5E1" font-size="13" font-weight="700">Stars</text>
+    </g>
+    <g transform="translate(308 96)">
+      <rect width="124" height="74" rx="14" fill="#0F172A" opacity="0.78"/>
+      <text x="62" y="31" text-anchor="middle" fill="#34D399" font-size="28" font-weight="850">3</text>
+      <text x="62" y="55" text-anchor="middle" fill="#CBD5E1" font-size="13" font-weight="700">Forks</text>
+    </g>
+  </g>
+
+  <g filter="url(#glow)">
+    <circle cx="28" cy="190" r="4" fill="#22D3EE"/>
+    <circle cx="151" cy="190" r="4" fill="#34D399"/>
+    <circle cx="274" cy="190" r="4" fill="#F59E0B"/>
+  </g>
+  <text x="42" y="195" fill="#94A3B8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="650">8 followers</text>
+  <text x="165" y="195" fill="#94A3B8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="650">8 following</text>
+  <text x="288" y="195" fill="#94A3B8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="650">since Jan 2020</text>
+</svg>

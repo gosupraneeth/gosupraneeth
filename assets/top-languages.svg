@@ -1,0 +1,62 @@
+<svg width="460" height="210" viewBox="0 0 460 210" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Praneeth Gosu top languages</title>
+  <desc id="desc">Static top language distribution from gosupraneeth public repositories.</desc>
+  <defs>
+    <linearGradient id="border" x1="0" y1="0" x2="460" y2="210" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="0.5" stop-color="#34D399"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="458" height="208" rx="18" fill="#171A29"/>
+  <rect x="1" y="1" width="458" height="208" rx="18" stroke="url(#border)" stroke-width="2" opacity="0.9"/>
+  <circle cx="394" cy="42" r="48" fill="#A78BFA" opacity="0.08"/>
+  <circle cx="76" cy="188" r="64" fill="#38BDF8" opacity="0.08"/>
+
+  <text x="28" y="43" fill="#E5E7EB" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="800">Top Languages</text>
+  <text x="28" y="68" fill="#94A3B8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Public repository byte share</text>
+
+  <g transform="translate(28 90)">
+    <rect width="404" height="16" rx="8" fill="#0F172A"/>
+    <rect x="0" y="0" width="253" height="16" rx="8" fill="#F7DF1E"/>
+    <rect x="253" y="0" width="69" height="16" fill="#DA5B0B"/>
+    <rect x="322" y="0" width="32" height="16" fill="#3572A5"/>
+    <rect x="354" y="0" width="18" height="16" fill="#3178C6"/>
+    <rect x="372" y="0" width="13" height="16" fill="#563D7C"/>
+    <rect x="385" y="0" width="10" height="16" fill="#E34C26"/>
+    <rect x="395" y="0" width="9" height="16" rx="4" fill="#94A3B8"/>
+  </g>
+
+  <g font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    <g transform="translate(30 130)">
+      <circle cx="0" cy="-4" r="5" fill="#F7DF1E"/>
+      <text x="14" y="0" fill="#CBD5E1">JavaScript</text>
+      <text x="124" y="0" fill="#60A5FA">62.6%</text>
+    </g>
+    <g transform="translate(242 130)">
+      <circle cx="0" cy="-4" r="5" fill="#DA5B0B"/>
+      <text x="14" y="0" fill="#CBD5E1">Jupyter</text>
+      <text x="96" y="0" fill="#60A5FA">17.0%</text>
+    </g>
+    <g transform="translate(30 157)">
+      <circle cx="0" cy="-4" r="5" fill="#3572A5"/>
+      <text x="14" y="0" fill="#CBD5E1">Python</text>
+      <text x="124" y="0" fill="#60A5FA">7.9%</text>
+    </g>
+    <g transform="translate(242 157)">
+      <circle cx="0" cy="-4" r="5" fill="#3178C6"/>
+      <text x="14" y="0" fill="#CBD5E1">TypeScript</text>
+      <text x="96" y="0" fill="#60A5FA">4.4%</text>
+    </g>
+    <g transform="translate(30 184)">
+      <circle cx="0" cy="-4" r="5" fill="#563D7C"/>
+      <text x="14" y="0" fill="#CBD5E1">CSS</text>
+      <text x="124" y="0" fill="#60A5FA">3.2%</text>
+    </g>
+    <g transform="translate(242 184)">
+      <circle cx="0" cy="-4" r="5" fill="#E34C26"/>
+      <text x="14" y="0" fill="#CBD5E1">HTML</text>
+      <text x="96" y="0" fill="#60A5FA">2.4%</text>
+    </g>
+  </g>
+</svg>

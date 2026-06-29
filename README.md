@@ -122,8 +122,8 @@
 ## 📊 GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=gosupraneeth&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Praneeth's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gosupraneeth&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Praneeth's top languages" />
+  <img width="49%" src="./assets/github-stats.svg" alt="Praneeth's GitHub stats" />
+  <img width="49%" src="./assets/top-languages.svg" alt="Praneeth's top languages" />
   <br />
   <img src="https://streak-stats.demolab.com?user=gosupraneeth&theme=tokyonight&hide_border=true" alt="Praneeth's GitHub streak" />
 </div>
