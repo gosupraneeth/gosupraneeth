@@ -131,17 +131,6 @@
   <img src="https://streak-stats.demolab.com?user=gosupraneeth&theme=tokyonight&hide_border=true" alt="Praneeth's GitHub streak" />
 </div>
 
-## 🧭 Engineering Themes
-
-```mermaid
-flowchart LR
-  A[User/workflow pain] --> B[Product thinking]
-  B --> C[Full-stack implementation]
-  C --> D[AI, data, or automation layer]
-  D --> E[Observability + feedback]
-  E --> F[Measurable team value]
-```
-
 ## 🏆 Research & Wins
 
 - 📄 **FRUCT 2023**: Decentralised Authentication Protocol for Devices & Users to Access Private Network Services Using Blockchain.
